@@ -129,7 +129,7 @@ Requires `ASRAI_PRIVATE_KEY` set in `~/.env` or environment. Payment is signed a
 | `portfolio_builder(amount?)` | The Asrai Plan: a long-term basket chosen by AI, one coin per narrative, split by the market state, with reasons and real results | $0.005 |
 | `model_portfolio` | Asrai's curated model portfolio — not the user's holdings (old name: portfolio) | $0.005 |
 | `ask_ai(question)` | AI analyst freeform answer | $0.01 |
-| `positions` | Your live open positions across connected exchanges (MEXC, Binance, Lighter) — requires exchange keys configured via /exchange_apis in Telegram | $0.005–$0.015 (1–3 calls) |
+| `positions` | Your live open positions: MEXC, Binance, Lighter (exchange keys via /exchange_apis in Telegram) + Hyperliquid (your Asrai Perps wallet, no keys) | $0.005–$0.015 (1–3 calls) |
 | `market_pulse` | The market in one call: regime, BTC filter, sentiment, S&P/Nasdaq, top key news | $0.025 (5 calls) |
 | `track_record` | Asrai's public AI-setup scorecard + paper account — free | FREE |
 | `coin_brief(symbol | symbols)` | Start here for a coin: 1D+4H trend, levels, ATR, signals with age, key news, verdict (3 calls per coin + 1 for the crowd mood of all, up to 10 coins) | $0.015 (3 calls) |
@@ -146,6 +146,7 @@ Requires `ASRAI_PRIVATE_KEY` set in `~/.env` or environment. Payment is signed a
 | `rr_check(entry, stop, targets)` | Free R:R + position-size calculator with Asrai's history per R:R band | FREE |
 | `chart_snapshot(symbol, timeframe)` | Chart picture with Asrai indicators → public image URL (+ PNG with inline) | $0.005 |
 | `indicator_guide(name)` | Reference guide for Asrai-specific indicators | FREE |
+| `perps_markets(symbol)` | Hyperliquid perps: price, 24h move, funding (who pays), open interest, max leverage — free public data | FREE |
 
 ## Exchange positions setup
 
