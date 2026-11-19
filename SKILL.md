@@ -147,6 +147,7 @@ Requires `ASRAI_PRIVATE_KEY` set in `~/.env` or environment. Payment is signed a
 | `chart_snapshot(symbol, timeframe)` | Chart picture with Asrai indicators → public image URL (+ PNG with inline) | $0.005 |
 | `indicator_guide(name)` | Reference guide for Asrai-specific indicators | FREE |
 | `perps_markets(symbol)` | Hyperliquid perps: price, 24h move, funding (who pays), open interest, max leverage — free public data | FREE |
+| `crowd_bets(symbol?)` | What the crowd bets on Polymarket: 50/50 price for the next days, reach/dip chances this month and year — free public data | FREE |
 
 ## Exchange positions setup
 
