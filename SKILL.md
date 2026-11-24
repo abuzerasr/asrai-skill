@@ -112,11 +112,12 @@ Requires `ASRAI_PRIVATE_KEY` set in `~/.env` or environment. Payment is signed a
 | `sentiment(symbol?)` | Market sentiment (CBBI, CMC AI, channel news, most talked / talk rising / most positive on X) or one coin's crowd mood | $0.005–$0.02 (1–4 calls) |
 | `late_unlocked_coins` | Post-vesting coins with low remaining selling pressure | $0.005 |
 | `trade_signals` | Trade setups: trending movers, bounces, SAR & MACD entries, RSI, Galaxy Score, stronger & weaker coins, Asrai signals of the last 3 days | $0.045 (9 calls) |
-| `technical_analysis(symbol, timeframe)` | Signals, Asrix, SuperAsrix, PSAR, MACD-DEMA, AlphaTrend, TD, SMC, S/R, Elliott Wave, Ichimoku | $0.055 (11 calls) |
+| `technical_analysis(symbol, timeframe)` | Signals, Asrix, SuperAsrix, PSAR, MACD-DEMA, AlphaTrend, TD, SMC, S/R, Elliott Wave, Ichimoku, RSI divergence | $0.06 (12 calls) |
 | `screener(ready, rules, sort, top, limit, list, screener_type)` | Coin screener: Asrai ready screens with backtest marks, your own rules (signals + indicators on 4h/1D/1W), or classic lists | $0.005–$0.01 (1–2 calls) |
 | `smart_money(symbol, timeframe)` | Order blocks, fair value gaps, support/resistance | $0.01 (2 calls) |
 | `elliott_wave(symbol, timeframe)` | Elliott Wave analysis | $0.005 |
 | `ichimoku(symbol, timeframe)` | Ichimoku cloud analysis | $0.005 |
+| `chart_read(symbol, timeframe, part)` | Chart facts with backtest marks: patterns (forming / broke out), the last 3 candles' names, volume bars | $0.005–$0.015 (1–3 calls) |
 | `cashflow(mode, symbol)` | Capital flow data — live (market/coin/group) and history (changes) | $0.005 |
 | `derivatives(symbol?)` | Futures facts: funding, open interest, long %, what drives the move | $0.005 |
 | `coin_info(symbol)` | Stats, price, tags, CMC AI + auto DEX data | $0.025–$0.03 (5–6 calls) |
