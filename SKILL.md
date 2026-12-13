@@ -131,7 +131,7 @@ Requires `ASRAI_PRIVATE_KEY` set in `~/.env` or environment. Payment is signed a
 | `model_portfolio` | Asrai's curated model portfolio — not the user's holdings (old name: portfolio) | $0.005 |
 | `ask_ai(question)` | AI analyst freeform answer | $0.01 |
 | `positions` | Your live open positions: MEXC, Binance, Lighter (exchange keys via /exchange_apis in Telegram) + Hyperliquid (your Asrai Perps wallet, no keys) | $0.005–$0.015 (1–3 calls) |
-| `market_pulse` | The market in one call: regime, BTC filter, sentiment, S&P/Nasdaq, top key news | $0.025 (5 calls) |
+| `market_pulse` | The market in one call: regime, BTC filter, sentiment, S&P/Nasdaq, 12-hour summary (what happened and why), top key news | $0.025 (5 calls) |
 | `track_record` | Asrai's public AI-setup scorecard + paper account — free | FREE |
 | `coin_brief(symbol | symbols)` | Start here for a coin: 1D+4H trend, levels, ATR, signals with age, key news, verdict (3 calls per coin + 1 for the crowd mood of all, up to 10 coins) | $0.015 (3 calls) |
 | `fresh_signals(days, side, timeframe)` | Asrai signals (Asrix, TD9, TD13…) of the last 1–14 days, newest first, with age | $0.005 |
