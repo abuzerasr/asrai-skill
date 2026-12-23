@@ -118,6 +118,7 @@ Requires `ASRAI_PRIVATE_KEY` set in `~/.env` or environment. Payment is signed a
 | `elliott_wave(symbol, timeframe)` | Elliott Wave analysis | $0.005 |
 | `ichimoku(symbol, timeframe)` | Ichimoku cloud analysis | $0.005 |
 | `chart_read(symbol, timeframe, part)` | Chart facts with backtest marks: patterns (forming / broke out), the last 3 candles' names, volume bars | $0.005–$0.015 (1–3 calls) |
+| `asrai_cycle(symbol)` | Asrai Cycle: market-psychology stage, Asrai Metric 0-100, Elliott A-B-C, Fibonacci, possible bottom zone, what to watch | $0.005 |
 | `cashflow(mode, symbol)` | Capital flow data — live (market/coin/group) and history (changes) | $0.005 |
 | `derivatives(symbol?)` | Futures facts: funding, open interest, long %, what drives the move | $0.005 |
 | `coin_info(symbol)` | Stats, price, tags, CMC AI + auto DEX data | $0.025–$0.03 (5–6 calls) |
